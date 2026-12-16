@@ -1,0 +1,38 @@
+# أسرار ومفاتيح — ممنوع أي حاجة من دي تترفع
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+tokens.json
+
+# بيئة بايثون
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# موديلات وملفات كبيرة
+models/
+*.bin
+*.gguf
+*.onnx
+*.ckpt
+*.safetensors
+
+# وسائط المشاريع
+projects/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+!assets/logo.png
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
